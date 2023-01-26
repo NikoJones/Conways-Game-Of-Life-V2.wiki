@@ -8,4 +8,4 @@ Some of the differences are as follows:
 - Code is in Java instead of Python
 - Using fewer libraries to limit setup issues
 - Aiming to avoid feature creep by eliminating drawing and erasing functions and create random generations of maps upon code execution
-
+- Display CGoL in terminal to prevent issues with GUI programs. Note: May use Processing in the future to implement a more concrete visual aspect
